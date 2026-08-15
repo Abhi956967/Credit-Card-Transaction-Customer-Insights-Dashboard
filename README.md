@@ -1,160 +1,184 @@
+<div align="center">
+
 # 💳 Credit Card Transaction & Customer Insights Dashboard
+### *End-to-End Financial Intelligence & Portfolio Analytics Solution*
 
-<div align="center">
+[![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
+[![SQL Database](https://img.shields.io/badge/SQL-PostgreSQL%20%2F%20SSMS-003B57?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![DAX](https://img.shields.io/badge/DAX-Calculations-orange?style=for-the-badge)](https://learn.microsoft.com/en-us/dax/)
+[![Data Modeling](https://img.shields.io/badge/Data_Modeling-Star_Schema-0078D4?style=for-the-badge)]()
+[![Status](https://img.shields.io/badge/Status-Complete-success?style=for-the-badge)]()
+
+<br/>
+
+[📸 Dashboard Gallery](#-dashboard-gallery) •
+[🎯 Project Overview](#-project-overview) •
+[📊 Key Metrics & KPIs](#-key-metrics--kpis) •
+[💡 Business Insights](#-business-insights--recommendations) •
+[🏗️ Architecture & Pipeline](#️-architecture--data-pipeline) •
+[📐 Data Model & DAX](#-data-model--dax-measures) •
+[🚀 Quick Start](#-quick-start-guide)
 
 ---
 
-## 📌 Executive Summary
-
-Financial institutions require real-time visibility into customer spending patterns, credit utilization, transaction channels, and delinquency risks to optimize revenue and mitigate default rates.
-
-This project delivers a **comprehensive Financial & Customer Intelligence Dashboard** engineered in **Power BI** with data ingested and transformed via **SQL**. It empowers business stakeholders, risk officers, and marketing teams to:
-
-- Monitor weekly & quarterly revenue fluctuations and transaction volumes.
-- Identify high-value customer segments by income level, age group, education, and job title.
-- Track portfolio health, revolving balances, and delinquency rates to safeguard asset quality.
-- Uncover expenditure trends across chip, swipe, and online transactions to drive targeted promotional campaigns.
-
----
-
-## 📊 Interactive Dashboard Showcase
-
-The Power BI solution is structured into specialized analytical views tailored for executive decision-making:
-
-### 1️⃣ Transaction & Revenue Overview (Executive Summary)
-
-> *High-level view of quarterly revenue, transaction volume, expenditure categories, card tier performance, and weekly trend analysis.*
-
-<div align="center">
-  <img src="Images/Trasnaction-Home%20Report.png" alt="Transaction Overview Dashboard" width="90%" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" />
 </div>
 
-<br />
+## 📸 Dashboard Gallery
 
-### 2️⃣ Customer Demographics & Behavioral Report
+### 1. Executive Transaction & Revenue Report
+> **Focus:** Real-time visibility into weekly/quarterly revenue trends, card categories, spending types, and transaction modes.
 
-> *Deep-dive into customer segmentation by gender, age bracket, education level, marital status, and regional distribution.*
-
-<div align="center">
-  <img src="Images/Customer%20Report.png" alt="Customer Demographics Report" width="90%" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" />
-</div>
-
-<br />
-
-### 3️⃣ Income & Revenue Stream Breakdown
-
-> *Granular analysis of revenue generation across customer income groups, credit limit bands, and acquisition costs.*
-
-<div align="center">
-  <img src="Images/Income%20Report.png" alt="Income & Revenue Report" width="90%" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" />
-</div>
-
-<br />
-
-### 4️⃣ Customer Detailed KPI Portfolio
-
-> *Tabular drill-down of individual client metrics, satisfaction scores, loan statuses, and risk profiles.*
-
-<div align="center">
-  <img src="Images/Customer%20Details%20Report.png" alt="Customer Details Report" width="90%" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" />
-</div>
+<p align="center">
+  <img src="Images/Trasnaction-Home%20Report.png" alt="Transaction Overview Dashboard" width="95%" />
+</p>
 
 ---
 
-## 🎯 Key Performance Indicators (KPIs)
+### 2. Customer Demographics & Segmentation Report
+> **Focus:** Portfolio segmentation by customer age group, gender, education level, marital status, and job classification.
 
-| Metric                             | Business Focus        | Impact / Value                                                          |
-| :--------------------------------- | :-------------------- | :---------------------------------------------------------------------- |
-| **Total Revenue**            | Financial Performance | Aggregate earnings from annual fees, interest, and transaction fees     |
-| **Total Transaction Amount** | Customer Spending     | Overall monetary volume processed through credit cards                  |
-| **Total Transaction Count**  | Engagement / Velocity | Frequency of card usage across point-of-sale and online channels        |
-| **Interest Earned**          | Margin Analysis       | Net interest margin generated from revolving balances                   |
-| **Delinquency Rate (%)**     | Risk & Asset Quality  | Proportion of delinquent accounts requiring credit control intervention |
-| **Avg Utilization Ratio**    | Credit Health         | Average credit line utilized per customer vs available credit limit     |
-| **Customer Acq. Cost (CAC)** | Marketing Efficiency  | Cost per customer onboarding across different acquisition channels      |
+<p align="center">
+  <img src="Images/Customer%20Report.png" alt="Customer Demographics Report" width="95%" />
+</p>
 
 ---
 
-## 💡 Key Business Insights
+### 3. Income & Revenue Stream Breakdown
+> **Focus:** Deep-dive into customer income brackets, credit limits, card utilization, and acquisition costs (CAC).
 
-### 💰 1. Revenue & Product Performance
-
-- **Card Tier Contribution:** **Blue Card** holders drive the highest aggregate revenue and transaction volume due to sheer market size, while **Platinum & Gold** tiers demonstrate significantly higher average spend per transaction.
-- **Top Expense Categories:** Highest customer spending is concentrated in **Bills, Entertainment, Grocery, and Fuel**.
-- **Transaction Modes:** **Swipe** and **Chip** transactions account for the majority of point-of-sale activity, with **Online** transactions exhibiting the highest quarter-over-quarter growth.
-
-### 👥 2. Customer Demographics & Behavior
-
-- **Core Age Demographic:** Customers aged **40–50 years** represent the largest revenue-contributing cohort, followed closely by the 30–40 age bracket.
-- **Gender Dynamics:** Male and female cardholders demonstrate balanced transaction frequencies, with distinct preferences in expenditure types.
-- **Job Profiles:** Business owners, White-collar professionals, and Government employees showcase higher credit limits and lower delinquency rates.
-
-### ⚠️ 3. Risk & Delinquency Management
-
-- **Delinquency Concentration:** Higher default risks are observed among accounts with sustained **credit utilization > 70%** and low customer satisfaction scores.
-- **Early Intervention Opportunity:** Weekly monitoring allows proactive credit limit adjustments and personalized repayment plans before 90-day delinquency escalation.
+<p align="center">
+  <img src="Images/Income%20Report.png" alt="Income and Revenue Breakdown" width="95%" />
+</p>
 
 ---
 
-## 🏗️ Data Architecture & ETL Pipeline
+### 4. Customer Detailed Portfolio & Risk Analysis
+> **Focus:** Granular client-level scorecard assessing satisfaction scores, loan status, revolving balances, and default risks.
+
+<p align="center">
+  <img src="Images/Customer%20Details%20Report.png" alt="Customer Details Report" width="95%" />
+</p>
+
+---
+
+## 🎯 Project Overview
+
+### ❓ Problem Statement
+Financial institutions manage massive streams of transaction data daily. Without an automated, consolidated reporting system, stakeholders face significant challenges:
+- **Revenue Blindspots:** Difficulty tracking weekly and quarterly fluctuations across products.
+- **Risk Exposure:** Delays in identifying high-utilization accounts and early delinquency indicators.
+- **Suboptimal Marketing:** Lack of granular demographic data to target high-lifetime-value customer segments.
+
+### 💡 Solution & Business Value
+This project delivers a centralized **Business Intelligence Dashboard** integrating **SQL-based ETL pipelines** with **Power BI interactive reporting**. It enables executive leadership, credit risk managers, and marketing teams to make proactive, data-driven decisions.
+
+---
+
+## 📊 Key Metrics & KPIs
+
+| KPI Metric | Business Focus | Description / Target |
+| :--- | :--- | :--- |
+| **Total Revenue** | 💰 Financial Health | Combined sum of Annual Fees, Total Transaction Amount, and Interest Earned |
+| **Total Transaction Amount** | 💳 Volume & Velocity | Aggregate spending volume processed across all cardholders |
+| **Total Transaction Count** | 📈 Usage Frequency | Total number of card transactions across retail and online channels |
+| **Total Interest Earned** | 🏦 Margin Driver | Net interest earned from revolving balances |
+| **Delinquency Rate (%)** | ⚠️ Risk Monitoring | Percentage of accounts classified as delinquent (`Delinquent_Acc = 1`) |
+| **Avg Utilization Ratio** | 📊 Credit Health | Average credit line utilized relative to assigned credit limit |
+| **Customer Acq. Cost (CAC)** | 🎯 Efficiency | Cost incurred to acquire and onboard cardholders per segment |
+
+---
+
+## 💡 Business Insights & Recommendations
+
+```
+┌──────────────────────────────────────────────────────────────────────────────────┐
+│                             EXECUTIVE TAKEAWAYS                                  │
+├────────────────────────────────┬─────────────────────────────────────────────────┤
+│ 💳 Product Performance         │ • Blue Card accounts generate the highest bulk  │
+│                                │   revenue due to user volume.                   │
+│                                │ • Gold & Platinum cards yield higher margin     │
+│                                │   per customer transaction.                     │
+├────────────────────────────────┼─────────────────────────────────────────────────┤
+│ 🛒 Spending Patterns           │ • Top 4 expense categories: Bills,              │
+│                                │   Entertainment, Grocery, and Fuel.             │
+│                                │ • Swipe & Chip dominate POS; Online payments    │
+│                                │   show rapid QoQ growth.                        │
+├────────────────────────────────┼─────────────────────────────────────────────────┤
+│ 👥 Customer Cohorts            │ • High-revenue demographic: Age group 40–50.    │
+│                                │ • Professionals & Business Owners demonstrate   │
+│                                │   lower default risk and higher credit limits.  │
+├────────────────────────────────┼─────────────────────────────────────────────────┤
+│ 🛡️ Risk Management            │ • Delinquency is concentrated among accounts    │
+│                                │   with sustained utilization > 70%.             │
+│                                │ • Weekly monitoring provides early warning for  │
+│                                │   credit control intervention before 90-day NPAs│
+└────────────────────────────────┴─────────────────────────────────────────────────┘
+```
+
+---
+
+## 🏗️ Architecture & Data Pipeline
 
 ```mermaid
-graph LR
-    A[Raw CSV Files<br/>cc_add.csv / customer.csv] -->|ETL Ingestion| B[(SQL Database<br/>PostgreSQL / SQL Server)]
-    B -->|Cleaned & Structured Queries| C[Power BI Power Query<br/>Data Transformation]
-    C -->|Star Schema Modeling| D[Semantic Data Model<br/>Relationships & DAX Measures]
-    D -->|Interactive Visualizations| E[Executive Dashboard Reports<br/>Transaction, Customer, Income Views]
+flowchart LR
+    A[📁 Raw CSV Data<br/>credit_card.csv<br/>customer.csv] --> B[(🗄️ SQL Database<br/>Staging & Schema Creation)]
+    B --> C[⚙️ Incremental Ingestion<br/>Week-53 Batch Simulation<br/>cc_add.csv / cust_add.csv]
+    C --> D[🔄 Power BI Power Query<br/>Data Transformation & Cleaning]
+    D --> E[📐 Star Schema Model<br/>1:1 & 1:Many Relationships]
+    E --> F[📊 Interactive Dashboards<br/>DAX KPIs & Visual Insights]
 ```
 
-### Pipeline Workflow:
+### 🛠️ Tech Stack
 
-1. **Raw Data Ingestion:** Stored in partitioned CSV formats (`credit_card.csv`, `customer.csv`).
-2. **Database Staging:** Relational schema creation and bulk loading via SQL `COPY` command.
-3. **Incremental Refresh Simulation:** Appending week-53 updates (`cc_add.csv`, `cust_add.csv`) directly into the pipeline to validate dynamic dashboard refreshes.
-4. **Data Modeling:** Creation of a multi-table Star Schema establishing one-to-many relationships across `Client_Num`.
-5. **DAX Calculations:** Implementation of measures for time-intelligence, running totals, and performance KPIs.
+| Technology | Role in Project |
+| :--- | :--- |
+| **Power BI Desktop** | Semantic modeling, interactive visualizations, and executive dashboards |
+| **SQL (PostgreSQL / SSMS)** | Relational database schema design, staging, data transformation & bulk ETL |
+| **DAX (Data Analysis Expressions)** | Custom measures for KPIs, time-intelligence, and percentage metrics |
+| **Power Query (M Engine)** | Data ingestion, typecasting, column profiling, and validation |
 
 ---
 
-## 📐 Data Modeling & DAX Measures
+## 📐 Data Model & DAX Measures
 
-### Data Schema Overview
-
-The model connects the **Credit Card Fact Table** with the **Customer Dimension Table** using `Client_Num` as the primary key relationship.
+### 🔹 Star Schema Relational Model
+The semantic model links the **Credit Card Transaction Fact Table** with the **Customer Demographic Dimension Table** via `Client_Num`:
 
 ```
-┌─────────────────────────────────┐           ┌─────────────────────────────────┐
-│           credit_card           │           │            customer             │
-├─────────────────────────────────┤           ├─────────────────────────────────┤
-│ PK/FK: Client_Num               │ ◄───────► │ PK: Client_Num                  │
-│ Card_Category                   │   (1:1)   │ Customer_Age                    │
-│ Annual_Fees                     │           │ Gender, Dependent_Count         │
-│ Activation_30_Days              │           │ Education_Level, Marital_Status │
-│ Customer_Acq_Cost               │           │ State_cd, Zipcode               │
-│ Week_Start_Date, Week_Num       │           │ Car_Owner, House_Owner          │
-│ Qtr, current_year               │           │ Personal_Loan, Contact          │
-│ Credit_Limit, Total_Revolving_Bal│          │ Customer_Job                    │
-│ Total_Trans_Amt, Total_Trans_Ct │           │ Income                          │
-│ Avg_Utilization_Ratio           │           │ Cust_Satisfaction_Score         │
-│ Use_Chip, Exp_Type              │           └─────────────────────────────────┘
-│ Interest_Earned, Delinquent_Acc │
-└─────────────────────────────────┘
+┌──────────────────────────────────────┐             ┌──────────────────────────────────────┐
+│       Fact: credit_card              │             │       Dimension: customer            │
+├──────────────────────────────────────┤             ├──────────────────────────────────────┤
+│ 🔑 PK/FK: Client_Num                 │ ◄─────────► │ 🔑 PK: Client_Num                    │
+│ • Card_Category                      │    (1:1)    │ • Customer_Age, Gender               │
+│ • Annual_Fees, Customer_Acq_Cost     │             │ • Dependent_Count, Education_Level   │
+│ • Week_Start_Date, Week_Num, Qtr     │             │ • Marital_Status, State_cd, Zipcode  │
+│ • Credit_Limit, Total_Revolving_Bal  │             │ • Car_Owner, House_Owner             │
+│ • Total_Trans_Amt, Total_Trans_Ct    │             │ • Personal_Loan, Customer_Job        │
+│ • Avg_Utilization_Ratio, Use_Chip    │             │ • Income, Cust_Satisfaction_Score    │
+│ • Exp_Type, Interest_Earned          │             └──────────────────────────────────────┘
+│ • Delinquent_Acc                     │
+└──────────────────────────────────────┘
 ```
 
-### Sample DAX Calculations
+<br/>
+
+### 🔹 Core DAX Measures
+
+<details>
+<summary><b>👉 Click to expand DAX calculations</b></summary>
 
 ```dax
-// 1. Total Revenue Calculation
+// 1. Total Revenue Measure
 Total_Revenue = 
     SUM(credit_card[Annual_Fees]) + 
     SUM(credit_card[Total_Trans_Amt]) + 
     SUM(credit_card[Interest_Earned])
 
-// 2. Total Transaction Count
+// 2. Total Transaction Volume
 Total_Transaction_Count = 
     SUM(credit_card[Total_Trans_Ct])
 
-// 3. Delinquency Rate Percentage
+// 3. Delinquency Rate (%)
 Delinquency_Rate = 
     DIVIDE(
         CALCULATE(COUNTROWS(credit_card), credit_card[Delinquent_Acc] = "1"),
@@ -173,18 +197,20 @@ WoW_Revenue_Growth =
     RETURN
         DIVIDE(CurrentWeekRevenue - PreviousWeekRevenue, PreviousWeekRevenue, 0)
 ```
+</details>
 
----
+<br/>
 
-## 💻 SQL Database Setup
+### 🔹 SQL Database Setup & ETL
 
-The relational database layer ensures data integrity and high-performance querying prior to BI ingestion:
+<details>
+<summary><b>👉 Click to expand SQL schema & bulk load scripts</b></summary>
 
 ```sql
--- 1. Create Database
+-- 1. Create Project Database
 CREATE DATABASE project;
 
--- 2. Create Credit Card Fact Table
+-- 2. Create Fact Table (Credit Card Transactions)
 CREATE TABLE credit_card (
     Client_Num INT,
     Card_Category VARCHAR(20),
@@ -206,7 +232,7 @@ CREATE TABLE credit_card (
     Delinquent_Acc VARCHAR(5)
 );
 
--- 3. Create Customer Dimension Table
+-- 3. Create Dimension Table (Customer Demographics)
 CREATE TABLE customer (
     Client_Num INT,
     Customer_Age INT,
@@ -225,74 +251,72 @@ CREATE TABLE customer (
     Cust_Satisfaction_Score INT
 );
 
--- 4. Bulk Ingest Initial & Incremental CSV Datasets
-COPY credit_card FROM '.../Dataset/credit_card.csv' DELIMITER ',' CSV HEADER;
-COPY customer FROM '.../Dataset/customer.csv' DELIMITER ',' CSV HEADER;
-COPY credit_card FROM '.../Dataset/cc_add.csv' DELIMITER ',' CSV HEADER;
-COPY customer FROM '.../Dataset/cust_add.csv' DELIMITER ',' CSV HEADER;
+-- 4. Bulk Load Initial & Week-53 Incremental Datasets
+COPY credit_card FROM 'Dataset/credit_card.csv' DELIMITER ',' CSV HEADER;
+COPY customer FROM 'Dataset/customer.csv' DELIMITER ',' CSV HEADER;
+COPY credit_card FROM 'Dataset/cc_add.csv' DELIMITER ',' CSV HEADER;
+COPY customer FROM 'Dataset/cust_add.csv' DELIMITER ',' CSV HEADER;
 ```
+</details>
 
 ---
 
-## 📁 Repository Structure
+## 📂 Repository Structure
 
 ```plaintext
 Credit-Card-Transaction-Report/
 │
-├── Dataset/                               # Raw & Incremental Data Files
-│   ├── credit_card.csv                   # Core credit card transaction dataset
-│   ├── customer.csv                      # Core customer demographic dataset
-│   ├── cc_add.csv                        # Incremental credit card batch (Week-53)
-│   └── cust_add.csv                      # Incremental customer batch (Week-53)
+├── Dataset/                               # Data Source Files
+│   ├── credit_card.csv                   # Historical transaction fact data
+│   ├── customer.csv                      # Historical customer demographic data
+│   ├── cc_add.csv                        # Week-53 transaction batch
+│   └── cust_add.csv                      # Week-53 customer batch
 │
-├── Images/                               # High-Resolution Dashboard Screenshots
-│   ├── Trasnaction-Home Report.png       # Executive Transaction Report
-│   ├── Customer Report.png               # Customer Demographics Report
-│   ├── Income Report.png                 # Income & Revenue Breakdown Report
-│   └── Customer Details Report.png       # Customer Drill-down & Scorecard
+├── Images/                               # Dashboard Previews
+│   ├── Trasnaction-Home Report.png       # View 1: Transaction & Revenue
+│   ├── Customer Report.png               # View 2: Customer Demographics
+│   ├── Income Report.png                 # View 3: Income & Revenue Breakdown
+│   └── Customer Details Report.png       # View 4: Customer Drilldown
 │
-├── Credit Card SQL Query.sql             # SQL Schema, Tables & ETL Ingestion Scripts
-├── Credit Card Transaction Dashboard.pbix# Interactive Power BI Dashboard File
-├── Credit Card Transaction Dashboard.pdf # Exported High-Quality Report PDF
-└── README.md                             # Comprehensive Project Documentation
+├── Credit Card SQL Query.sql             # SQL Database & ETL Scripts
+├── Credit Card Transaction Dashboard.pbix# Power BI Working File
+├── Credit Card Transaction Dashboard.pdf # Exported High-Resolution PDF
+└── README.md                             # Project Documentation
 ```
 
 ---
 
-## 🚀 Getting Started / Reproduction
+## 🚀 Quick Start Guide
 
-### Prerequisites
+### Step 1: Clone Repository
+```bash
+git clone https://github.com/<your-username>/Credit-Card-Transaction-Report.git
+cd Credit-Card-Transaction-Report
+```
 
-- [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (Latest Version)
-- [PostgreSQL](https://www.postgresql.org/) / [SQL Server Management Studio (SSMS)](https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms)
+### Step 2: Set Up Database & Ingest Data
+1. Open your SQL client (e.g., pgAdmin, SSMS).
+2. Execute the queries inside `Credit Card SQL Query.sql`.
+3. Ingest CSV datasets from the `Dataset/` folder.
 
-### Steps to Run:
-
-1. **Clone the Repository:**
-   ```bash
-   git clone https://github.com/<your-username>/Credit-Card-Transaction-Report.git
-   cd Credit-Card-Transaction-Report
-   ```
-2. **Execute Database Script:**
-   - Open `Credit Card SQL Query.sql` in your SQL tool.
-   - Run the script to create tables and import data from the `Dataset/` folder.
-3. **Open Power BI Dashboard:**
-   - Launch `Credit Card Transaction Dashboard.pbix` in Power BI Desktop.
-   - Refresh data sources or explore the pre-loaded interactive dashboard reports.
+### Step 3: Open Dashboard
+1. Open `Credit Card Transaction Dashboard.pbix` with **Power BI Desktop**.
+2. Click **Refresh** to reload the updated model or inspect the visuals directly.
+3. You can also view the pre-rendered PDF report in `Credit Card Transaction Dashboard.pdf`.
 
 ---
 
-## 👨‍💻 Author & Contact
+## 👤 Author & Connect
 
-**Data Analyst / Business Intelligence Engineer**
+**Data Analyst / Business Intelligence Developer**
 
-- 💼 **LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/in/abhishek-maurya-3aa00223b)
+- 💼 **LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/)
 - 🐙 **GitHub:** [Your GitHub Profile](https://github.com/)
-- 📧 **Email:** [your.email@example.com](am6007965@gmail.com)
-- 🌐 **Portfolio:** [Your Portfolio Website](https://github.com/Abhi956967/IntelliCore_Intelligent-RAG-Based-AI-Assistant)
+- 📧 **Email:** [your.email@example.com](mailto:your.email@example.com)
+- 🌐 **Portfolio:** [Your Portfolio Website](https://yourportfolio.com/)
 
 ---
 
 <div align="center">
-⭐ <i>If you found this project insightful or useful for your own work, please consider giving it a star!</i> ⭐
+⭐ <i>If you found this project helpful, feel free to give it a star!</i> ⭐
 </div>
