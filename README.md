@@ -310,10 +310,10 @@ cd Credit-Card-Transaction-Report
 
 **Data Analyst / Business Intelligence Developer**
 
-- 💼 **LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/)
-- 🐙 **GitHub:** [Your GitHub Profile](https://github.com/)
-- 📧 **Email:** [your.email@example.com](mailto:your.email@example.com)
-- 🌐 **Portfolio:** [Your Portfolio Website](https://yourportfolio.com/)
+- 💼 **LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/in/abhishek-maurya-3aa00223b)
+- 🐙 **GitHub:** [Your GitHub Profile](https://github.com/Abhi956967)
+- 📧 **Email:** [your.email@example.com](am6007965@gmail.com)
+- 🌐 **Portfolio:** [Your Portfolio Website](https://github.com/Abhi956967/IntelliCore_Intelligent-RAG-Based-AI-Assistant)
 
 ---
 
